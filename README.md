@@ -20,7 +20,7 @@ I maintain a disciplined daily learning routine to expand my technical skill set
 
 |        **Position**         |     **Date**      |                                                            **Contents**                                                            |   **Organization**    |
 | :-------------------------: | :---------------: | :--------------------------------------------------------------------------------------------------------------------------------: | :-------------------: |
-| **User Interface engineer** |  2020. 3 ~ 현재   |                                               kakaopay webview & PC front UI develop                                               |     **Kakaopay**      |
+| **Front End Developer** |  2020. 3 ~ 현재   |                                               kakaopay webview & PC front UI develop                                               |     **Kakaopay**      |
 |   **Front end developer**   | 2018. 2 ~ 2020. 2 | 1. netmarble in game poker, gostop, etc game webview and Web front develop.<br /> 2. Big data management site front develop(d3.js) | **Zempot(Netmarble)** |
 |      **Web Publisher**      | 2015. 11 ~ 2018.1 |                                          Amorepacific markup & management<br />(aritaum)                                           |      **IShfit**       |
 
